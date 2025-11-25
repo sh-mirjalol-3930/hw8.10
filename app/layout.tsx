@@ -24,10 +24,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 min-h-screen`}>
+        <header className="border-b-3 shadow-[0_0_20px_green]">
+          <div className="max-w-6xl mx-auto px-4 py-3 flex items-center gap-4">
+            <h1>TodoList</h1>
+          </div>
+        </header>
+        <main className="max-w-6xl mx-auto px-4">{children}</main>
       </body>
     </html>
   );
